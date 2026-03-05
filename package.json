@@ -9,7 +9,7 @@
   "license": "Unlicensed",
   "dependencies": {
     "cors": "^2.7.1",
-    "express": "^4.13.3",
+    "express": "^4.22.0",
     "http-proxy-middleware": "^0.13.0",
     "morgan": "^1.7.0"
   },
