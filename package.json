@@ -10,7 +10,7 @@
   "dependencies": {
     "cors": "^2.7.1",
     "express": "^4.13.3",
-    "http-proxy-middleware": "^0.13.0",
+    "http-proxy-middleware": "^2.0.9",
     "morgan": "^1.7.0"
   },
   "engines": {
